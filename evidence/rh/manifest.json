@@ -1,0 +1,212 @@
+{
+  "id": "subject-rh.manifest",
+  "ruta": "GET /manifest",
+  "esperado": "200, `technicalId: \"subject-rh\"`",
+  "muta": "no",
+  "via": "app :3213",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "id": "SUBJECT-rh",
+    "technicalId": "subject-rh",
+    "name": "Recursos Humanos",
+    "version": "0.3.10",
+    "image": "ghcr.io/opus-perpetuus/subject-rh:0.3.10",
+    "compat": {
+      "nox": ">=0.5.0",
+      "kit": "^0.5.0"
+    },
+    "api": {
+      "basePath": "/",
+      "port": 3000,
+      "healthPath": "/health"
+    },
+    "permissions": [
+      {
+        "id": "subject.rh.departments.read",
+        "label": "Ver Departamentos"
+      },
+      {
+        "id": "subject.rh.departments.write",
+        "label": "Editar Departamentos"
+      },
+      {
+        "id": "subject.rh.employee.read",
+        "label": "Ver Empleados"
+      },
+      {
+        "id": "subject.rh.employee.write",
+        "label": "Editar Empleados"
+      },
+      {
+        "id": "subject.rh.payroll-receipt.read",
+        "label": "Ver Recibos de nómina"
+      },
+      {
+        "id": "subject.rh.payroll-receipt.write",
+        "label": "Editar Recibos de nómina"
+      },
+      {
+        "id": "subject.rh.labor-schedule.read",
+        "label": "Ver Horarios laborales"
+      },
+      {
+        "id": "subject.rh.labor-schedule.write",
+        "label": "Editar Horarios laborales"
+      },
+      {
+        "id": "subject.rh.labor-incident.read",
+        "label": "Ver Incidencias laborales"
+      },
+      {
+        "id": "subject.rh.labor-incident.write",
+        "label": "Editar Incidencias laborales"
+      },
+      {
+        "id": "subject.rh.payroll-period.read",
+        "label": "Ver Periodos de nómina"
+      },
+      {
+        "id": "subject.rh.payroll-period.write",
+        "label": "Editar Periodos de nómina"
+      },
+      {
+        "id": "subject.rh.payroll-concept.read",
+        "label": "Ver Conceptos de nómina"
+      },
+      {
+        "id": "subject.rh.payroll-concept.write",
+        "label": "Editar Conceptos de nómina"
+      }
+    ],
+    "menu": [
+      {
+        "id": "rh.root",
+        "label": "RH",
+        "order": 0,
+        "children": [
+          {
+            "id": "rh.departments",
+            "label": "Departamentos",
+            "pageId": "rh.departments",
+            "order": 0,
+            "path": "departments",
+            "permission": "subject.rh.departments.read",
+            "icon": "document"
+          },
+          {
+            "id": "rh.employee",
+            "label": "Empleados",
+            "pageId": "rh.employee",
+            "order": 0,
+            "path": "employee",
+            "permission": "subject.rh.employee.read",
+            "icon": "document"
+          },
+          {
+            "id": "rh.folder.nomina-menu-management-0",
+            "label": "Nómina",
+            "order": 20,
+            "children": [
+              {
+                "id": "rh.payroll-concept",
+                "label": "Conceptos de nómina",
+                "pageId": "rh.payroll-concept",
+                "order": 10,
+                "path": "payroll-concept",
+                "permission": "subject.rh.payroll-concept.read",
+                "icon": "document"
+              },
+              {
+                "id": "rh.labor-schedule",
+                "label": "Horarios laborales",
+                "pageId": "rh.labor-schedule",
+                "order": 20,
+                "path": "labor-schedule",
+                "permission": "subject.rh.labor-schedule.read",
+                "icon": "document"
+              },
+              {
+                "id": "rh.labor-incident",
+                "label": "Incidencias laborales",
+                "pageId": "rh.labor-incident",
+                "order": 30,
+                "path": "labor-incident",
+                "permission": "subject.rh.labor-incident.read",
+                "icon": "document"
+              },
+              {
+                "id": "rh.payroll-period",
+                "label": "Periodos de nómina",
+                "pageId": "rh.payroll-period",
+                "order": 40,
+                "path": "payroll-period",
+                "permission": "subject.rh.payroll-period.read",
+                "icon": "document"
+              },
+              {
+                "id": "rh.payroll-receipt",
+                "label": "Recibos de nómina",
+                "pageId": "rh.payroll-receipt",
+                "order": 50,
+                "path": "payroll-receipt",
+                "permission": "subject.rh.payroll-receipt.read",
+                "icon": "document"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "rh.departments",
+        "path": "departments",
+        "permission": "subject.rh.departments.read"
+      },
+      {
+        "id": "rh.employee",
+        "path": "employee",
+        "permission": "subject.rh.employee.read"
+      },
+      {
+        "id": "rh.payroll-receipt",
+        "path": "payroll-receipt",
+        "permission": "subject.rh.payroll-receipt.read"
+      },
+      {
+        "id": "rh.labor-schedule",
+        "path": "labor-schedule",
+        "permission": "subject.rh.labor-schedule.read"
+      },
+      {
+        "id": "rh.labor-incident",
+        "path": "labor-incident",
+        "permission": "subject.rh.labor-incident.read"
+      },
+      {
+        "id": "rh.payroll-period",
+        "path": "payroll-period",
+        "permission": "subject.rh.payroll-period.read"
+      },
+      {
+        "id": "rh.payroll-concept",
+        "path": "payroll-concept",
+        "permission": "subject.rh.payroll-concept.read"
+      }
+    ],
+    "storage": {
+      "domain": "shared-nox-postgres",
+      "files": false
+    },
+    "resources": {
+      "departments": "departments",
+      "employee": "employee",
+      "payroll-receipt": "payroll-receipt",
+      "labor-schedule": "labor-schedule",
+      "labor-incident": "labor-incident",
+      "payroll-period": "payroll-period",
+      "payroll-concept": "payroll-concept"
+    }
+  }
+}
