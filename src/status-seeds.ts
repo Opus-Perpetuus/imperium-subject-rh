@@ -27,20 +27,20 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** Periodo de nómina: draft → open → generating → closed. */
 export const PAYROLL_PERIOD_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "draft", label: "Borrador", color: "#6c757d", icon: "fas fa-file" },
-  { value: "open", label: "Abierto", color: "#0d6efd", icon: "fas fa-folder-open" },
-  { value: "closed", label: "Cerrado", color: "#198754", icon: "fas fa-lock" },
-  { value: "generating", label: "Generando recibos", color: "#ffc107", icon: "fas fa-spinner" },
+  { value: "draft", label: "Borrador", color: "#6c757d", icon: "file-earmark" },
+  { value: "open", label: "Abierto", color: "#0d6efd", icon: "folder2-open" },
+  { value: "closed", label: "Cerrado", color: "#198754", icon: "lock" },
+  { value: "generating", label: "Generando recibos", color: "#ffc107", icon: "arrow-repeat" },
 ];
 
 /** Recibo de nómina / timbrado. */
 export const PAYROLL_RECEIPT_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "draft", label: "Borrador", color: "#6c757d", icon: "fas fa-file" },
-  { value: "calculated", label: "Calculado", color: "#0dcaf0", icon: "fas fa-calculator" },
-  { value: "ready_to_stamp", label: "Listo para timbrar", color: "#0d6efd", icon: "fas fa-stamp" },
-  { value: "stamping", label: "Timbrando", color: "#ffc107", icon: "fas fa-spinner" },
-  { value: "stamped", label: "Timbrado", color: "#198754", icon: "fas fa-check-circle" },
-  { value: "error", label: "Error", color: "#dc3545", icon: "fas fa-exclamation-triangle" },
+  { value: "draft", label: "Borrador", color: "#6c757d", icon: "file-earmark" },
+  { value: "calculated", label: "Calculado", color: "#0dcaf0", icon: "calculator" },
+  { value: "ready_to_stamp", label: "Listo para timbrar", color: "#0d6efd", icon: "stamp" },
+  { value: "stamping", label: "Timbrando", color: "#ffc107", icon: "arrow-repeat" },
+  { value: "stamped", label: "Timbrado", color: "#198754", icon: "check-circle" },
+  { value: "error", label: "Error", color: "#dc3545", icon: "exclamation-triangle" },
 ];
 
 export const STATUS_OPTION_SEEDS: StatusOptionSeed[] = [
